@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T06:50:23.589Z",
-  "date": "2026-12-27",
+  "updated_at": "2026-12-28T07:42:31.407Z",
+  "date": "2026-12-28",
   "count": 35,
   "dams": [
     {
@@ -15,11 +15,11 @@
         99.120667,
         14.4
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 17024.34,
-      "storage_percent": 95.94,
-      "inflow_mcm": 7.75,
-      "outflow_mcm": 13,
+      "date": "2026-12-28",
+      "storage_mcm": 17016.16,
+      "storage_percent": 95.89,
+      "inflow_mcm": 2.94,
+      "outflow_mcm": 13.05,
       "water_level_msl": 0,
       "status": "critical",
       "status_color": "#EF4444",
@@ -27,14 +27,6 @@
       "status_label_en": "Critical",
       "capacity_mcm": 17745,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 17081.63,
-          "storage_percent": 96.26,
-          "inflow_mcm": 3.13,
-          "outflow_mcm": 17.02,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 17069.35,
@@ -82,6 +74,14 @@
           "inflow_mcm": 7.75,
           "outflow_mcm": 13,
           "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 17016.16,
+          "storage_percent": 95.89,
+          "inflow_mcm": 2.94,
+          "outflow_mcm": 13.05,
+          "water_level_msl": 0
         }
       ],
       "national_rank": 1
@@ -98,10 +98,10 @@
         98.971456,
         17.241944
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 9020.41,
-      "storage_percent": 67.01,
-      "inflow_mcm": 3.4,
+      "date": "2026-12-28",
+      "storage_mcm": 8995.71,
+      "storage_percent": 66.82,
+      "inflow_mcm": 1.03,
       "outflow_mcm": 25,
       "water_level_msl": 0,
       "status": "normal",
@@ -110,14 +110,6 @@
       "status_label_en": "Normal",
       "capacity_mcm": 13462,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 9164.83,
-          "storage_percent": 68.08,
-          "inflow_mcm": 3.06,
-          "outflow_mcm": 25,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 9139.79,
@@ -165,6 +157,14 @@
           "inflow_mcm": 3.4,
           "outflow_mcm": 25,
           "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 8995.71,
+          "storage_percent": 66.82,
+          "inflow_mcm": 1.03,
+          "outflow_mcm": 25,
+          "water_level_msl": 0
         }
       ],
       "national_rank": 2
@@ -181,11 +181,11 @@
         100.554936,
         17.768056
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 6676.23,
-      "storage_percent": 70.2,
-      "inflow_mcm": 3.77,
-      "outflow_mcm": 24.95,
+      "date": "2026-12-28",
+      "storage_mcm": 6654.37,
+      "storage_percent": 69.97,
+      "inflow_mcm": 3.89,
+      "outflow_mcm": 25.05,
       "water_level_msl": 0,
       "status": "normal",
       "status_color": "#10B981",
@@ -193,14 +193,6 @@
       "status_label_en": "Normal",
       "capacity_mcm": 9510,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 6803.69,
-          "storage_percent": 71.54,
-          "inflow_mcm": 5.81,
-          "outflow_mcm": 24.98,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 6781.63,
@@ -248,6 +240,14 @@
           "inflow_mcm": 3.77,
           "outflow_mcm": 24.95,
           "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 6654.37,
+          "storage_percent": 69.97,
+          "inflow_mcm": 3.89,
+          "outflow_mcm": 25.05,
+          "water_level_msl": 0
         }
       ],
       "national_rank": 3
@@ -264,11 +264,11 @@
         98.60411,
         14.7975
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 8035.57,
-      "storage_percent": 90.69,
+      "date": "2026-12-28",
+      "storage_mcm": 8020.86,
+      "storage_percent": 90.53,
       "inflow_mcm": 0,
-      "outflow_mcm": 10.09,
+      "outflow_mcm": 9.99,
       "water_level_msl": 0,
       "status": "warning",
       "status_color": "#F59E0B",
@@ -276,14 +276,6 @@
       "status_label_en": "Warning",
       "capacity_mcm": 8860,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 8091.06,
-          "storage_percent": 91.32,
-          "inflow_mcm": 0,
-          "outflow_mcm": 10.11,
-          "water_level_msl": 152.95
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 8080.06,
@@ -326,10 +318,18 @@
         },
         {
           "date": "2026-12-27",
-          "storage_mcm": 8035.57,
-          "storage_percent": 90.69,
+          "storage_mcm": 8020.86,
+          "storage_percent": 90.53,
+          "inflow_mcm": -3.83,
+          "outflow_mcm": 10,
+          "water_level_msl": 152.78
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 8020.86,
+          "storage_percent": 90.53,
           "inflow_mcm": 0,
-          "outflow_mcm": 10.09,
+          "outflow_mcm": 9.99,
           "water_level_msl": 0
         }
       ],
@@ -347,11 +347,11 @@
         98.670247,
         9.054554
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 4108.72,
-      "storage_percent": 72.86,
-      "inflow_mcm": 3.83,
-      "outflow_mcm": 3.49,
+      "date": "2026-12-28",
+      "storage_mcm": 4107.23,
+      "storage_percent": 72.84,
+      "inflow_mcm": 1.47,
+      "outflow_mcm": 2.62,
       "water_level_msl": 0,
       "status": "normal",
       "status_color": "#10B981",
@@ -359,14 +359,6 @@
       "status_label_en": "Normal",
       "capacity_mcm": 5639,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 4117.67,
-          "storage_percent": 73.02,
-          "inflow_mcm": 2.36,
-          "outflow_mcm": 3.51,
-          "water_level_msl": 85.86
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 4116.18,
@@ -409,10 +401,18 @@
         },
         {
           "date": "2026-12-27",
-          "storage_mcm": 4108.72,
-          "storage_percent": 72.86,
-          "inflow_mcm": 3.83,
-          "outflow_mcm": 3.49,
+          "storage_mcm": 4107.23,
+          "storage_percent": 72.84,
+          "inflow_mcm": 1.47,
+          "outflow_mcm": 2.62,
+          "water_level_msl": 85.79
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 4107.23,
+          "storage_percent": 72.84,
+          "inflow_mcm": 1.47,
+          "outflow_mcm": 2.62,
           "water_level_msl": 0
         }
       ],
@@ -430,11 +430,11 @@
         102.621325,
         16.770278
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 1262.05,
-      "storage_percent": 51.91,
-      "inflow_mcm": 0,
-      "outflow_mcm": 3.19,
+      "date": "2026-12-28",
+      "storage_mcm": 1259.46,
+      "storage_percent": 51.81,
+      "inflow_mcm": 1.73,
+      "outflow_mcm": 3.01,
       "water_level_msl": 0,
       "status": "normal",
       "status_color": "#10B981",
@@ -442,14 +442,6 @@
       "status_label_en": "Normal",
       "capacity_mcm": 2431,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 1282.9,
-          "storage_percent": 52.77,
-          "inflow_mcm": 0,
-          "outflow_mcm": 1.53,
-          "water_level_msl": 178.42
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 1280.28,
@@ -492,10 +484,18 @@
         },
         {
           "date": "2026-12-27",
-          "storage_mcm": 1262.05,
-          "storage_percent": 51.91,
-          "inflow_mcm": 0,
-          "outflow_mcm": 3.19,
+          "storage_mcm": 1259.46,
+          "storage_percent": 51.81,
+          "inflow_mcm": 1.73,
+          "outflow_mcm": 3.01,
+          "water_level_msl": 178.33
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 1259.46,
+          "storage_percent": 51.81,
+          "inflow_mcm": 1.73,
+          "outflow_mcm": 3.01,
           "water_level_msl": 0
         }
       ],
@@ -513,11 +513,11 @@
         103.4385,
         16.60243
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 1036.53,
-      "storage_percent": 52.35,
+      "date": "2026-12-28",
+      "storage_mcm": 1032.44,
+      "storage_percent": 52.14,
       "inflow_mcm": 0,
-      "outflow_mcm": 0.68,
+      "outflow_mcm": 1.06,
       "water_level_msl": 0,
       "status": "normal",
       "status_color": "#10B981",
@@ -525,14 +525,6 @@
       "status_label_en": "Normal",
       "capacity_mcm": 1980,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 1048.84,
-          "storage_percent": 52.97,
-          "inflow_mcm": 0,
-          "outflow_mcm": 0.37,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 1046.78,
@@ -580,6 +572,14 @@
           "inflow_mcm": 0,
           "outflow_mcm": 0.68,
           "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 1032.44,
+          "storage_percent": 52.14,
+          "inflow_mcm": 0,
+          "outflow_mcm": 1.06,
+          "water_level_msl": 0
         }
       ],
       "national_rank": 7
@@ -596,9 +596,9 @@
         105.42089,
         15.202778
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 1567.53,
-      "storage_percent": 79.73,
+      "date": "2026-12-28",
+      "storage_mcm": 1562.51,
+      "storage_percent": 79.48,
       "inflow_mcm": 0,
       "outflow_mcm": 1,
       "water_level_msl": 0,
@@ -608,14 +608,6 @@
       "status_label_en": "Normal",
       "capacity_mcm": 1966,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 1603,
-          "storage_percent": 81.54,
-          "inflow_mcm": 0,
-          "outflow_mcm": 0.99,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 1595.36,
@@ -663,6 +655,14 @@
           "inflow_mcm": 0,
           "outflow_mcm": 1,
           "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 1562.51,
+          "storage_percent": 79.48,
+          "inflow_mcm": 0,
+          "outflow_mcm": 1,
+          "water_level_msl": 0
         }
       ],
       "national_rank": 8
@@ -679,11 +679,11 @@
         101.273,
         6.15473
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 878.9,
-      "storage_percent": 60.43,
-      "inflow_mcm": 14.5,
-      "outflow_mcm": 2.6,
+      "date": "2026-12-28",
+      "storage_mcm": 889.16,
+      "storage_percent": 61.14,
+      "inflow_mcm": 12.89,
+      "outflow_mcm": 2.54,
       "water_level_msl": 0,
       "status": "normal",
       "status_color": "#10B981",
@@ -691,14 +691,6 @@
       "status_label_en": "Normal",
       "capacity_mcm": 1454,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 858.58,
-          "storage_percent": 59.03,
-          "inflow_mcm": 4.69,
-          "outflow_mcm": 2.6,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 860.19,
@@ -746,6 +738,14 @@
           "inflow_mcm": 14.5,
           "outflow_mcm": 2.6,
           "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 889.16,
+          "storage_percent": 61.14,
+          "inflow_mcm": 12.89,
+          "outflow_mcm": 2.54,
+          "water_level_msl": 0
         }
       ],
       "national_rank": 9
@@ -762,9 +762,9 @@
         101.076111,
         14.856944
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 761.47,
-      "storage_percent": 87.37,
+      "date": "2026-12-28",
+      "storage_mcm": 756.88,
+      "storage_percent": 86.85,
       "inflow_mcm": 0,
       "outflow_mcm": 3.89,
       "water_level_msl": 0,
@@ -774,14 +774,6 @@
       "status_label_en": "Warning",
       "capacity_mcm": 960,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 790.5,
-          "storage_percent": 90.71,
-          "inflow_mcm": 0.49,
-          "outflow_mcm": 3.03,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 784.39,
@@ -829,6 +821,14 @@
           "inflow_mcm": 0,
           "outflow_mcm": 3.89,
           "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 756.88,
+          "storage_percent": 86.85,
+          "inflow_mcm": 0,
+          "outflow_mcm": 3.89,
+          "water_level_msl": 0
         }
       ],
       "national_rank": 10
@@ -845,9 +845,9 @@
         100.415556,
         17.182222
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 816.9,
-      "storage_percent": 87,
+      "date": "2026-12-28",
+      "storage_mcm": 813.93,
+      "storage_percent": 86.68,
       "inflow_mcm": 0.23,
       "outflow_mcm": 3.02,
       "water_level_msl": 0,
@@ -857,14 +857,6 @@
       "status_label_en": "Warning",
       "capacity_mcm": 939,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 833.9,
-          "storage_percent": 88.81,
-          "inflow_mcm": 0.26,
-          "outflow_mcm": 3.02,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 830.93,
@@ -912,6 +904,14 @@
           "inflow_mcm": 0.23,
           "outflow_mcm": 3.02,
           "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 813.93,
+          "storage_percent": 86.68,
+          "inflow_mcm": 0.23,
+          "outflow_mcm": 3.02,
+          "water_level_msl": 0
         }
       ],
       "national_rank": 11
@@ -928,9 +928,9 @@
         99.629886,
         12.917017
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 591.69,
-      "storage_percent": 83.34,
+      "date": "2026-12-28",
+      "storage_mcm": 589.89,
+      "storage_percent": 83.08,
       "inflow_mcm": 0.52,
       "outflow_mcm": 2.16,
       "water_level_msl": 0,
@@ -940,14 +940,6 @@
       "status_label_en": "Warning",
       "capacity_mcm": 710,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 601.15,
-          "storage_percent": 84.67,
-          "inflow_mcm": 3.61,
-          "outflow_mcm": 2.58,
-          "water_level_msl": 96.61
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 600.24,
@@ -992,6 +984,14 @@
           "date": "2026-12-27",
           "storage_mcm": 591.69,
           "storage_percent": 83.34,
+          "inflow_mcm": 0.5,
+          "outflow_mcm": 2.18,
+          "water_level_msl": 96.4
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 589.89,
+          "storage_percent": 83.08,
           "inflow_mcm": 0.52,
           "outflow_mcm": 2.16,
           "water_level_msl": 0
@@ -1011,11 +1011,11 @@
         103.75,
         17.3
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 257.62,
-      "storage_percent": 49.54,
-      "inflow_mcm": 0,
-      "outflow_mcm": 0,
+      "date": "2026-12-28",
+      "storage_mcm": 257.06,
+      "storage_percent": 49.43,
+      "inflow_mcm": 0.16,
+      "outflow_mcm": 0.36,
       "water_level_msl": 0,
       "status": "normal",
       "status_color": "#10B981",
@@ -1023,14 +1023,6 @@
       "status_label_en": "Normal",
       "capacity_mcm": 520,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 262.14,
-          "storage_percent": 50.41,
-          "inflow_mcm": 0,
-          "outflow_mcm": 1.4,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 260.45,
@@ -1078,6 +1070,14 @@
           "inflow_mcm": 0,
           "outflow_mcm": 0,
           "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 257.06,
+          "storage_percent": 49.43,
+          "inflow_mcm": 0.16,
+          "outflow_mcm": 0.36,
+          "water_level_msl": 0
         }
       ],
       "national_rank": 13
@@ -1094,9 +1094,9 @@
         101.647778,
         13.431944
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 330.35,
-      "storage_percent": 78.65,
+      "date": "2026-12-28",
+      "storage_mcm": 327.9,
+      "storage_percent": 78.07,
       "inflow_mcm": 0,
       "outflow_mcm": 2.31,
       "water_level_msl": 0,
@@ -1106,14 +1106,6 @@
       "status_label_en": "Normal",
       "capacity_mcm": 420,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 345.25,
-          "storage_percent": 82.2,
-          "inflow_mcm": 0,
-          "outflow_mcm": 2.31,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 342.8,
@@ -1161,6 +1153,14 @@
           "inflow_mcm": 0,
           "outflow_mcm": 2.31,
           "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 327.9,
+          "storage_percent": 78.07,
+          "inflow_mcm": 0,
+          "outflow_mcm": 2.31,
+          "water_level_msl": 0
         }
       ],
       "national_rank": 14
@@ -1177,10 +1177,10 @@
         99.816667,
         12.451389
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 302.15,
-      "storage_percent": 77.28,
-      "inflow_mcm": 0.18,
+      "date": "2026-12-28",
+      "storage_mcm": 301.87,
+      "storage_percent": 77.2,
+      "inflow_mcm": 0,
       "outflow_mcm": 0.18,
       "water_level_msl": 0,
       "status": "normal",
@@ -1189,14 +1189,6 @@
       "status_label_en": "Normal",
       "capacity_mcm": 391,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 306.15,
-          "storage_percent": 78.3,
-          "inflow_mcm": 0.08,
-          "outflow_mcm": 0.36,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 305.58,
@@ -1244,6 +1236,14 @@
           "inflow_mcm": 0.18,
           "outflow_mcm": 0.18,
           "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 301.87,
+          "storage_percent": 77.2,
+          "inflow_mcm": 0,
+          "outflow_mcm": 0.18,
+          "water_level_msl": 0
         }
       ],
       "national_rank": 15
@@ -1260,10 +1260,10 @@
         101.561667,
         14.865
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 276.46,
-      "storage_percent": 87.91,
-      "inflow_mcm": 0.28,
+      "date": "2026-12-28",
+      "storage_mcm": 275.81,
+      "storage_percent": 87.7,
+      "inflow_mcm": 0.19,
       "outflow_mcm": 0.35,
       "water_level_msl": 0,
       "status": "warning",
@@ -1272,14 +1272,6 @@
       "status_label_en": "Warning",
       "capacity_mcm": 314,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 277.78,
-          "storage_percent": 88.33,
-          "inflow_mcm": 0.4,
-          "outflow_mcm": 0.17,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 278.11,
@@ -1327,6 +1319,14 @@
           "inflow_mcm": 0.28,
           "outflow_mcm": 0.35,
           "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 275.81,
+          "storage_percent": 87.7,
+          "inflow_mcm": 0.19,
+          "outflow_mcm": 0.35,
+          "water_level_msl": 0
         }
       ],
       "national_rank": 16
@@ -1343,9 +1343,9 @@
         99.661749,
         14.830645
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 235.25,
-      "storage_percent": 78.68,
+      "date": "2026-12-28",
+      "storage_mcm": 235,
+      "storage_percent": 78.6,
       "inflow_mcm": 0,
       "outflow_mcm": 0.06,
       "water_level_msl": 0,
@@ -1355,14 +1355,6 @@
       "status_label_en": "Normal",
       "capacity_mcm": 299,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 236.75,
-          "storage_percent": 79.18,
-          "inflow_mcm": 0,
-          "outflow_mcm": 0.06,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 236.5,
@@ -1410,6 +1402,14 @@
           "inflow_mcm": 0,
           "outflow_mcm": 0.06,
           "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 235,
+          "storage_percent": 78.6,
+          "inflow_mcm": 0,
+          "outflow_mcm": 0.06,
+          "water_level_msl": 0
         }
       ],
       "national_rank": 17
@@ -1426,9 +1426,9 @@
         102.027308,
         14.080838
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 261.42,
-      "storage_percent": 88.7,
+      "date": "2026-12-28",
+      "storage_mcm": 260.66,
+      "storage_percent": 88.44,
       "inflow_mcm": 0,
       "outflow_mcm": 0.5,
       "water_level_msl": 0,
@@ -1438,14 +1438,6 @@
       "status_label_en": "Warning",
       "capacity_mcm": 295,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 265.26,
-          "storage_percent": 90,
-          "inflow_mcm": 0.14,
-          "outflow_mcm": 0.57,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 264.49,
@@ -1493,6 +1485,14 @@
           "inflow_mcm": 0,
           "outflow_mcm": 0.5,
           "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 260.66,
+          "storage_percent": 88.44,
+          "inflow_mcm": 0,
+          "outflow_mcm": 0.5,
+          "water_level_msl": 0
         }
       ],
       "national_rank": 18
@@ -1509,9 +1509,9 @@
         101.558297,
         12.977205
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 258.56,
-      "storage_percent": 87.65,
+      "date": "2026-12-28",
+      "storage_mcm": 257.68,
+      "storage_percent": 87.35,
       "inflow_mcm": 0,
       "outflow_mcm": 0.42,
       "water_level_msl": 0,
@@ -1521,14 +1521,6 @@
       "status_label_en": "Warning",
       "capacity_mcm": 295,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 263.5,
-          "storage_percent": 89.32,
-          "inflow_mcm": 0,
-          "outflow_mcm": 0.39,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 262.78,
@@ -1576,6 +1568,14 @@
           "inflow_mcm": 0,
           "outflow_mcm": 0.42,
           "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 257.68,
+          "storage_percent": 87.35,
+          "inflow_mcm": 0,
+          "outflow_mcm": 0.42,
+          "water_level_msl": 0
         }
       ],
       "national_rank": 19
@@ -1592,9 +1592,9 @@
         102.2774,
         14.415833
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 171.75,
-      "storage_percent": 62.45,
+      "date": "2026-12-28",
+      "storage_mcm": 171.49,
+      "storage_percent": 62.36,
       "inflow_mcm": 0,
       "outflow_mcm": 0.03,
       "water_level_msl": 0,
@@ -1604,14 +1604,6 @@
       "status_label_en": "Normal",
       "capacity_mcm": 275,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 173.33,
-          "storage_percent": 63.03,
-          "inflow_mcm": 0.16,
-          "outflow_mcm": 0.03,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 173.06,
@@ -1659,6 +1651,14 @@
           "inflow_mcm": 0,
           "outflow_mcm": 0.03,
           "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 171.49,
+          "storage_percent": 62.36,
+          "inflow_mcm": 0,
+          "outflow_mcm": 0.03,
+          "water_level_msl": 0
         }
       ],
       "national_rank": 20
@@ -1675,10 +1675,10 @@
         99.04011,
         19.16138
       ],
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "storage_mcm": 272.26,
       "storage_percent": 102.86,
-      "inflow_mcm": 0.27,
+      "inflow_mcm": 0.19,
       "outflow_mcm": 0.19,
       "water_level_msl": 0,
       "status": "critical",
@@ -1687,14 +1687,6 @@
       "status_label_en": "Critical",
       "capacity_mcm": 265,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 272.01,
-          "storage_percent": 102.65,
-          "inflow_mcm": 0.27,
-          "outflow_mcm": 0,
-          "water_level_msl": 396.94
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 272.01,
@@ -1737,9 +1729,17 @@
         },
         {
           "date": "2026-12-27",
+          "storage_mcm": 272.34,
+          "storage_percent": 102.77,
+          "inflow_mcm": 0.27,
+          "outflow_mcm": 0,
+          "water_level_msl": 396.96
+        },
+        {
+          "date": "2026-12-28",
           "storage_mcm": 272.26,
           "storage_percent": 102.86,
-          "inflow_mcm": 0.27,
+          "inflow_mcm": 0.19,
           "outflow_mcm": 0.19,
           "water_level_msl": 0
         }
@@ -1758,10 +1758,10 @@
         99.121978,
         18.92348
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 185.79,
-      "storage_percent": 70.64,
-      "inflow_mcm": 0.16,
+      "date": "2026-12-28",
+      "storage_mcm": 185.87,
+      "storage_percent": 70.67,
+      "inflow_mcm": 0.15,
       "outflow_mcm": 0.07,
       "water_level_msl": 0,
       "status": "normal",
@@ -1770,14 +1770,6 @@
       "status_label_en": "Normal",
       "capacity_mcm": 263,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 185.22,
-          "storage_percent": 70.43,
-          "inflow_mcm": 0.17,
-          "outflow_mcm": 0.07,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 185.36,
@@ -1825,6 +1817,14 @@
           "inflow_mcm": 0.16,
           "outflow_mcm": 0.07,
           "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 185.87,
+          "storage_percent": 70.67,
+          "inflow_mcm": 0.15,
+          "outflow_mcm": 0.07,
+          "water_level_msl": 0
         }
       ],
       "national_rank": 22
@@ -1841,11 +1841,11 @@
         101.321389,
         14.314722
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 201.63,
-      "storage_percent": 90.01,
-      "inflow_mcm": 0.14,
-      "outflow_mcm": 1.28,
+      "date": "2026-12-28",
+      "storage_mcm": 199.26,
+      "storage_percent": 88.96,
+      "inflow_mcm": 0.55,
+      "outflow_mcm": 2.87,
       "water_level_msl": 0,
       "status": "warning",
       "status_color": "#F59E0B",
@@ -1853,14 +1853,6 @@
       "status_label_en": "Warning",
       "capacity_mcm": 224,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 206.96,
-          "storage_percent": 92.39,
-          "inflow_mcm": 0.02,
-          "outflow_mcm": 1.27,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 205.66,
@@ -1908,6 +1900,14 @@
           "inflow_mcm": 0.14,
           "outflow_mcm": 1.28,
           "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 199.26,
+          "storage_percent": 88.96,
+          "inflow_mcm": 0.55,
+          "outflow_mcm": 2.87,
+          "water_level_msl": 0
         }
       ],
       "national_rank": 23
@@ -1924,9 +1924,9 @@
         99.642272,
         18.809072
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 168.98,
-      "storage_percent": 99.4,
+      "date": "2026-12-28",
+      "storage_mcm": 168.85,
+      "storage_percent": 99.33,
       "inflow_mcm": 0.03,
       "outflow_mcm": 0.16,
       "water_level_msl": 0,
@@ -1936,14 +1936,6 @@
       "status_label_en": "Critical",
       "capacity_mcm": 170,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 169.51,
-          "storage_percent": 99.71,
-          "inflow_mcm": 0.01,
-          "outflow_mcm": 0.14,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 169.51,
@@ -1991,6 +1983,14 @@
           "inflow_mcm": 0.03,
           "outflow_mcm": 0.16,
           "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 168.85,
+          "storage_percent": 99.33,
+          "inflow_mcm": 0.03,
+          "outflow_mcm": 0.16,
+          "water_level_msl": 0
         }
       ],
       "national_rank": 24
@@ -2007,9 +2007,9 @@
         103.938048,
         16.971667
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 83.86,
-      "storage_percent": 50.82,
+      "date": "2026-12-28",
+      "storage_mcm": 83.72,
+      "storage_percent": 50.74,
       "inflow_mcm": 0,
       "outflow_mcm": 0,
       "water_level_msl": 0,
@@ -2019,14 +2019,6 @@
       "status_label_en": "Normal",
       "capacity_mcm": 165,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 84.42,
-          "storage_percent": 51.16,
-          "inflow_mcm": 0,
-          "outflow_mcm": 0,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 84.42,
@@ -2074,6 +2066,14 @@
           "inflow_mcm": 0,
           "outflow_mcm": 0,
           "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 83.72,
+          "storage_percent": 50.74,
+          "inflow_mcm": 0,
+          "outflow_mcm": 0,
+          "water_level_msl": 0
         }
       ],
       "national_rank": 25
@@ -2090,11 +2090,11 @@
         101.654593,
         16.533333
       ],
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "storage_mcm": 140.07,
       "storage_percent": 85.41,
-      "inflow_mcm": 0.15,
-      "outflow_mcm": 0.22,
+      "inflow_mcm": 0.02,
+      "outflow_mcm": 0,
       "water_level_msl": 0,
       "status": "warning",
       "status_color": "#F59E0B",
@@ -2102,14 +2102,6 @@
       "status_label_en": "Warning",
       "capacity_mcm": 164,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 140.17,
-          "storage_percent": 85.47,
-          "inflow_mcm": 0.42,
-          "outflow_mcm": 0,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 140.17,
@@ -2157,6 +2149,14 @@
           "inflow_mcm": 0.15,
           "outflow_mcm": 0.22,
           "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 140.07,
+          "storage_percent": 85.41,
+          "inflow_mcm": 0.02,
+          "outflow_mcm": 0,
+          "water_level_msl": 0
         }
       ],
       "national_rank": 26
@@ -2173,11 +2173,11 @@
         101.297011,
         12.934647
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 174.02,
-      "storage_percent": 106.27,
-      "inflow_mcm": 0.37,
-      "outflow_mcm": 0.85,
+      "date": "2026-12-28",
+      "storage_mcm": 173.06,
+      "storage_percent": 105.69,
+      "inflow_mcm": 0,
+      "outflow_mcm": 0.78,
       "water_level_msl": 0,
       "status": "critical",
       "status_color": "#EF4444",
@@ -2185,14 +2185,6 @@
       "status_label_en": "Critical",
       "capacity_mcm": 164,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 177.12,
-          "storage_percent": 108.16,
-          "inflow_mcm": 0.48,
-          "outflow_mcm": 0.72,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 176.88,
@@ -2240,6 +2232,14 @@
           "inflow_mcm": 0.37,
           "outflow_mcm": 0.85,
           "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 173.06,
+          "storage_percent": 105.69,
+          "inflow_mcm": 0,
+          "outflow_mcm": 0.78,
+          "water_level_msl": 0
         }
       ],
       "national_rank": 27
@@ -2256,9 +2256,9 @@
         99.450405,
         15.534533
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 150.11,
-      "storage_percent": 93.82,
+      "date": "2026-12-28",
+      "storage_mcm": 148.61,
+      "storage_percent": 92.88,
       "inflow_mcm": 0,
       "outflow_mcm": 1.5,
       "water_level_msl": 0,
@@ -2268,14 +2268,6 @@
       "status_label_en": "Warning",
       "capacity_mcm": 160,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 157.41,
-          "storage_percent": 98.38,
-          "inflow_mcm": 0,
-          "outflow_mcm": 0.5,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 156.71,
@@ -2323,6 +2315,14 @@
           "inflow_mcm": 0,
           "outflow_mcm": 1.5,
           "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 148.61,
+          "storage_percent": 92.88,
+          "inflow_mcm": 0,
+          "outflow_mcm": 1.5,
+          "water_level_msl": 0
         }
       ],
       "national_rank": 28
@@ -2339,10 +2339,10 @@
         101.839596,
         14.594286
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 130.23,
-      "storage_percent": 84.02,
-      "inflow_mcm": 0.07,
+      "date": "2026-12-28",
+      "storage_mcm": 130.34,
+      "storage_percent": 84.09,
+      "inflow_mcm": 0.18,
       "outflow_mcm": 0,
       "water_level_msl": 0,
       "status": "warning",
@@ -2351,14 +2351,6 @@
       "status_label_en": "Warning",
       "capacity_mcm": 155,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 131.56,
-          "storage_percent": 84.88,
-          "inflow_mcm": 0.23,
-          "outflow_mcm": 0.04,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 131.2,
@@ -2406,6 +2398,14 @@
           "inflow_mcm": 0.07,
           "outflow_mcm": 0,
           "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 130.34,
+          "storage_percent": 84.09,
+          "inflow_mcm": 0.18,
+          "outflow_mcm": 0,
+          "water_level_msl": 0
         }
       ],
       "national_rank": 29
@@ -2422,9 +2422,9 @@
         102.147056,
         14.484167
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 90.25,
-      "storage_percent": 64,
+      "date": "2026-12-28",
+      "storage_mcm": 90.12,
+      "storage_percent": 63.91,
       "inflow_mcm": 0,
       "outflow_mcm": 0.04,
       "water_level_msl": 0,
@@ -2434,14 +2434,6 @@
       "status_label_en": "Normal",
       "capacity_mcm": 141,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 90.9,
-          "storage_percent": 64.47,
-          "inflow_mcm": 0.1,
-          "outflow_mcm": 0.04,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 90.77,
@@ -2489,6 +2481,14 @@
           "inflow_mcm": 0,
           "outflow_mcm": 0.04,
           "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 90.12,
+          "storage_percent": 63.91,
+          "inflow_mcm": 0,
+          "outflow_mcm": 0.04,
+          "water_level_msl": 0
         }
       ],
       "national_rank": 30
@@ -2505,9 +2505,9 @@
         102.5724,
         17.3604
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 65.21,
-      "storage_percent": 48.1,
+      "date": "2026-12-28",
+      "storage_mcm": 65.09,
+      "storage_percent": 48.01,
       "inflow_mcm": 0,
       "outflow_mcm": 0.1,
       "water_level_msl": 0,
@@ -2517,14 +2517,6 @@
       "status_label_en": "Normal",
       "capacity_mcm": 135,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 66.44,
-          "storage_percent": 49.01,
-          "inflow_mcm": 0,
-          "outflow_mcm": 0.08,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 66.19,
@@ -2572,6 +2564,14 @@
           "inflow_mcm": 0,
           "outflow_mcm": 0.1,
           "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 65.09,
+          "storage_percent": 48.01,
+          "inflow_mcm": 0,
+          "outflow_mcm": 0.1,
+          "water_level_msl": 0
         }
       ],
       "national_rank": 31
@@ -2588,10 +2588,10 @@
         102.759722,
         14.299444
       ],
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "storage_mcm": 64.31,
       "storage_percent": 52.97,
-      "inflow_mcm": 0,
+      "inflow_mcm": 0.04,
       "outflow_mcm": 0,
       "water_level_msl": 0,
       "status": "normal",
@@ -2600,14 +2600,6 @@
       "status_label_en": "Normal",
       "capacity_mcm": 121,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 64.88,
-          "storage_percent": 53.43,
-          "inflow_mcm": 0.05,
-          "outflow_mcm": 0,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 64.74,
@@ -2655,6 +2647,14 @@
           "inflow_mcm": 0,
           "outflow_mcm": 0,
           "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 64.31,
+          "storage_percent": 52.97,
+          "inflow_mcm": 0.04,
+          "outflow_mcm": 0,
+          "water_level_msl": 0
         }
       ],
       "national_rank": 32
@@ -2671,11 +2671,11 @@
         100.966202,
         13.221432
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 105.91,
-      "storage_percent": 90.52,
-      "inflow_mcm": 0.22,
-      "outflow_mcm": 0.5,
+      "date": "2026-12-28",
+      "storage_mcm": 105.35,
+      "storage_percent": 90.04,
+      "inflow_mcm": 0,
+      "outflow_mcm": 0.49,
       "water_level_msl": 0,
       "status": "warning",
       "status_color": "#F59E0B",
@@ -2683,14 +2683,6 @@
       "status_label_en": "Warning",
       "capacity_mcm": 117,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 109.17,
-          "storage_percent": 93.31,
-          "inflow_mcm": 0.01,
-          "outflow_mcm": 0.51,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 108.83,
@@ -2738,6 +2730,14 @@
           "inflow_mcm": 0.22,
           "outflow_mcm": 0.5,
           "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 105.35,
+          "storage_percent": 90.04,
+          "inflow_mcm": 0,
+          "outflow_mcm": 0.49,
+          "water_level_msl": 0
         }
       ],
       "national_rank": 33
@@ -2754,9 +2754,9 @@
         99.4518,
         17.3201
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 83.88,
-      "storage_percent": 76.25,
+      "date": "2026-12-28",
+      "storage_mcm": 83.23,
+      "storage_percent": 75.67,
       "inflow_mcm": 0,
       "outflow_mcm": 0.65,
       "water_level_msl": 0,
@@ -2766,14 +2766,6 @@
       "status_label_en": "Normal",
       "capacity_mcm": 110,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 89.53,
-          "storage_percent": 81.39,
-          "inflow_mcm": 0,
-          "outflow_mcm": 0.83,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 88.48,
@@ -2821,6 +2813,14 @@
           "inflow_mcm": 0,
           "outflow_mcm": 0.65,
           "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 83.23,
+          "storage_percent": 75.67,
+          "inflow_mcm": 0,
+          "outflow_mcm": 0.65,
+          "water_level_msl": 0
         }
       ],
       "national_rank": 34
@@ -2837,11 +2837,11 @@
         99.624806,
         18.523833
       ],
-      "date": "2026-12-27",
-      "storage_mcm": 102.32,
-      "storage_percent": 96.33,
-      "inflow_mcm": 0.43,
-      "outflow_mcm": 0.27,
+      "date": "2026-12-28",
+      "storage_mcm": 102.01,
+      "storage_percent": 96.03,
+      "inflow_mcm": 0.23,
+      "outflow_mcm": 0.54,
       "water_level_msl": 0,
       "status": "critical",
       "status_color": "#EF4444",
@@ -2849,14 +2849,6 @@
       "status_label_en": "Critical",
       "capacity_mcm": 106,
       "history7Days": [
-        {
-          "date": "2026-12-21",
-          "storage_mcm": 101.85,
-          "storage_percent": 95.89,
-          "inflow_mcm": 0.35,
-          "outflow_mcm": 0.27,
-          "water_level_msl": 0
-        },
         {
           "date": "2026-12-22",
           "storage_mcm": 101.93,
@@ -2903,6 +2895,14 @@
           "storage_percent": 96.33,
           "inflow_mcm": 0.43,
           "outflow_mcm": 0.27,
+          "water_level_msl": 0
+        },
+        {
+          "date": "2026-12-28",
+          "storage_mcm": 102.01,
+          "storage_percent": 96.03,
+          "inflow_mcm": 0.23,
+          "outflow_mcm": 0.54,
           "water_level_msl": 0
         }
       ],
