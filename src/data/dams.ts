@@ -13,11 +13,11 @@ export const DAMS_DATA: DamTelemetry[] = [
       99.120667,
       14.4
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 16975.32,
-    "storage_percent": 95.66,
-    "inflow_mcm": 5.59,
-    "outflow_mcm": 12.96,
+    "date": "2027-01-02",
+    "storage_mcm": 16963.08,
+    "storage_percent": 95.59,
+    "inflow_mcm": 2.14,
+    "outflow_mcm": 13,
     "water_level_msl": 0,
     "status": "critical",
     "status_color": "#EF4444",
@@ -25,14 +25,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Critical",
     "capacity_mcm": 17745,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 17032.52,
-        "storage_percent": 95.98,
-        "inflow_mcm": 2.76,
-        "outflow_mcm": 10.02,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 17024.34,
@@ -80,6 +72,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "inflow_mcm": 5.59,
         "outflow_mcm": 12.96,
         "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 16963.08,
+        "storage_percent": 95.59,
+        "inflow_mcm": 2.14,
+        "outflow_mcm": 13,
+        "water_level_msl": 0
       }
     ],
     "national_rank": 1
@@ -96,11 +96,11 @@ export const DAMS_DATA: DamTelemetry[] = [
       98.971456,
       17.241944
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 8880.44,
-    "storage_percent": 65.97,
-    "inflow_mcm": 1.37,
-    "outflow_mcm": 30.03,
+    "date": "2027-01-02",
+    "storage_mcm": 8848.79,
+    "storage_percent": 65.73,
+    "inflow_mcm": 0,
+    "outflow_mcm": 30.01,
     "water_level_msl": 0,
     "status": "normal",
     "status_color": "#10B981",
@@ -108,14 +108,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Normal",
     "capacity_mcm": 13462,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 9042.69,
-        "storage_percent": 67.17,
-        "inflow_mcm": 3.33,
-        "outflow_mcm": 25,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 9020.41,
@@ -163,6 +155,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "inflow_mcm": 1.37,
         "outflow_mcm": 30.03,
         "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 8848.79,
+        "storage_percent": 65.73,
+        "inflow_mcm": 0,
+        "outflow_mcm": 30.01,
+        "water_level_msl": 0
       }
     ],
     "national_rank": 2
@@ -179,11 +179,11 @@ export const DAMS_DATA: DamTelemetry[] = [
       100.554936,
       17.768056
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 6565.1,
-    "storage_percent": 69.03,
-    "inflow_mcm": 1.7,
-    "outflow_mcm": 24.89,
+    "date": "2027-01-02",
+    "storage_mcm": 6543.41,
+    "storage_percent": 68.81,
+    "inflow_mcm": 4.15,
+    "outflow_mcm": 25.06,
     "water_level_msl": 0,
     "status": "normal",
     "status_color": "#10B981",
@@ -191,14 +191,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Normal",
     "capacity_mcm": 9510,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 6698.12,
-        "storage_percent": 70.43,
-        "inflow_mcm": 5.93,
-        "outflow_mcm": 24.96,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 6676.23,
@@ -246,6 +238,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "inflow_mcm": 1.7,
         "outflow_mcm": 24.89,
         "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 6543.41,
+        "storage_percent": 68.81,
+        "inflow_mcm": 4.15,
+        "outflow_mcm": 25.06,
+        "water_level_msl": 0
       }
     ],
     "national_rank": 3
@@ -262,11 +262,11 @@ export const DAMS_DATA: DamTelemetry[] = [
       98.60411,
       14.7975
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 7976.82,
-    "storage_percent": 90.03,
-    "inflow_mcm": 1.91,
-    "outflow_mcm": 12.02,
+    "date": "2027-01-02",
+    "storage_mcm": 7965.83,
+    "storage_percent": 89.91,
+    "inflow_mcm": 2.05,
+    "outflow_mcm": 12.03,
     "water_level_msl": 0,
     "status": "warning",
     "status_color": "#F59E0B",
@@ -274,14 +274,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Warning",
     "capacity_mcm": 8860,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 8035.57,
-        "storage_percent": 90.69,
-        "inflow_mcm": -0.06,
-        "outflow_mcm": 10.09,
-        "water_level_msl": 152.82
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 8020.86,
@@ -324,10 +316,18 @@ export const DAMS_DATA: DamTelemetry[] = [
       },
       {
         "date": "2027-01-01",
-        "storage_mcm": 7976.82,
-        "storage_percent": 90.03,
-        "inflow_mcm": 1.91,
-        "outflow_mcm": 12.02,
+        "storage_mcm": 7965.83,
+        "storage_percent": 89.91,
+        "inflow_mcm": 2.05,
+        "outflow_mcm": 12.03,
+        "water_level_msl": 152.63
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 7965.83,
+        "storage_percent": 89.91,
+        "inflow_mcm": 2.05,
+        "outflow_mcm": 12.03,
         "water_level_msl": 0
       }
     ],
@@ -345,11 +345,11 @@ export const DAMS_DATA: DamTelemetry[] = [
       98.670247,
       9.054554
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 4098.29,
-    "storage_percent": 72.68,
-    "inflow_mcm": 2.34,
-    "outflow_mcm": 3.49,
+    "date": "2027-01-02",
+    "storage_mcm": 4096.8,
+    "storage_percent": 72.65,
+    "inflow_mcm": 2.21,
+    "outflow_mcm": 3.28,
     "water_level_msl": 0,
     "status": "normal",
     "status_color": "#10B981",
@@ -357,14 +357,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Normal",
     "capacity_mcm": 5639,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 4108.72,
-        "storage_percent": 72.86,
-        "inflow_mcm": 3.83,
-        "outflow_mcm": 3.49,
-        "water_level_msl": 85.8
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 4107.23,
@@ -407,10 +399,18 @@ export const DAMS_DATA: DamTelemetry[] = [
       },
       {
         "date": "2027-01-01",
-        "storage_mcm": 4098.29,
-        "storage_percent": 72.68,
-        "inflow_mcm": 2.34,
-        "outflow_mcm": 3.49,
+        "storage_mcm": 4096.8,
+        "storage_percent": 72.65,
+        "inflow_mcm": 2.21,
+        "outflow_mcm": 3.28,
+        "water_level_msl": 85.72
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 4096.8,
+        "storage_percent": 72.65,
+        "inflow_mcm": 2.21,
+        "outflow_mcm": 3.28,
         "water_level_msl": 0
       }
     ],
@@ -428,11 +428,11 @@ export const DAMS_DATA: DamTelemetry[] = [
       102.621325,
       16.770278
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 1241.43,
-    "storage_percent": 51.07,
-    "inflow_mcm": 0.24,
-    "outflow_mcm": 4.08,
+    "date": "2027-01-02",
+    "storage_mcm": 1233.76,
+    "storage_percent": 50.75,
+    "inflow_mcm": 0,
+    "outflow_mcm": 4.09,
     "water_level_msl": 0,
     "status": "normal",
     "status_color": "#10B981",
@@ -440,14 +440,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Normal",
     "capacity_mcm": 2431,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 1262.05,
-        "storage_percent": 51.91,
-        "inflow_mcm": 0,
-        "outflow_mcm": 3.19,
-        "water_level_msl": 178.34
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 1259.46,
@@ -490,10 +482,18 @@ export const DAMS_DATA: DamTelemetry[] = [
       },
       {
         "date": "2027-01-01",
-        "storage_mcm": 1241.43,
-        "storage_percent": 51.07,
-        "inflow_mcm": 0.24,
-        "outflow_mcm": 4.08,
+        "storage_mcm": 1233.76,
+        "storage_percent": 50.75,
+        "inflow_mcm": 0,
+        "outflow_mcm": 4.09,
+        "water_level_msl": 178.23
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 1233.76,
+        "storage_percent": 50.75,
+        "inflow_mcm": 0,
+        "outflow_mcm": 4.09,
         "water_level_msl": 0
       }
     ],
@@ -511,11 +511,11 @@ export const DAMS_DATA: DamTelemetry[] = [
       103.4385,
       16.60243
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 1016.17,
-    "storage_percent": 51.32,
+    "date": "2027-01-02",
+    "storage_mcm": 1012.12,
+    "storage_percent": 51.12,
     "inflow_mcm": 0.25,
-    "outflow_mcm": 3.47,
+    "outflow_mcm": 4.35,
     "water_level_msl": 0,
     "status": "normal",
     "status_color": "#10B981",
@@ -523,14 +523,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Normal",
     "capacity_mcm": 1980,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 1038.58,
-        "storage_percent": 52.45,
-        "inflow_mcm": 0,
-        "outflow_mcm": 0.37,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 1036.53,
@@ -578,6 +570,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "inflow_mcm": 0.25,
         "outflow_mcm": 3.47,
         "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 1012.12,
+        "storage_percent": 51.12,
+        "inflow_mcm": 0.25,
+        "outflow_mcm": 4.35,
+        "water_level_msl": 0
       }
     ],
     "national_rank": 7
@@ -594,10 +594,10 @@ export const DAMS_DATA: DamTelemetry[] = [
       105.42089,
       15.202778
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 1547.48,
-    "storage_percent": 78.71,
-    "inflow_mcm": 1.71,
+    "date": "2027-01-02",
+    "storage_mcm": 1542.49,
+    "storage_percent": 78.46,
+    "inflow_mcm": 0,
     "outflow_mcm": 1.03,
     "water_level_msl": 0,
     "status": "normal",
@@ -606,14 +606,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Normal",
     "capacity_mcm": 1966,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 1572.57,
-        "storage_percent": 79.99,
-        "inflow_mcm": 0,
-        "outflow_mcm": 1.01,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 1567.53,
@@ -661,6 +653,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "inflow_mcm": 1.71,
         "outflow_mcm": 1.03,
         "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 1542.49,
+        "storage_percent": 78.46,
+        "inflow_mcm": 0,
+        "outflow_mcm": 1.03,
+        "water_level_msl": 0
       }
     ],
     "national_rank": 8
@@ -677,11 +677,11 @@ export const DAMS_DATA: DamTelemetry[] = [
       101.273,
       6.15473
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 903.65,
-    "storage_percent": 62.13,
-    "inflow_mcm": 5.91,
-    "outflow_mcm": 2.51,
+    "date": "2027-01-02",
+    "storage_mcm": 905.31,
+    "storage_percent": 62.25,
+    "inflow_mcm": 4.23,
+    "outflow_mcm": 2.44,
     "water_level_msl": 0,
     "status": "normal",
     "status_color": "#10B981",
@@ -689,14 +689,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Normal",
     "capacity_mcm": 1454,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 867.08,
-        "storage_percent": 59.62,
-        "inflow_mcm": 3.02,
-        "outflow_mcm": 2.53,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 878.9,
@@ -744,6 +736,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "inflow_mcm": 5.91,
         "outflow_mcm": 2.51,
         "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 905.31,
+        "storage_percent": 62.25,
+        "inflow_mcm": 4.23,
+        "outflow_mcm": 2.44,
+        "water_level_msl": 0
       }
     ],
     "national_rank": 9
@@ -760,11 +760,11 @@ export const DAMS_DATA: DamTelemetry[] = [
       101.076111,
       14.856944
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 738.54,
-    "storage_percent": 84.74,
+    "date": "2027-01-02",
+    "storage_mcm": 733.96,
+    "storage_percent": 84.22,
     "inflow_mcm": 0,
-    "outflow_mcm": 3.03,
+    "outflow_mcm": 3.02,
     "water_level_msl": 0,
     "status": "warning",
     "status_color": "#F59E0B",
@@ -772,14 +772,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Warning",
     "capacity_mcm": 960,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 766.05,
-        "storage_percent": 87.9,
-        "inflow_mcm": 0,
-        "outflow_mcm": 3.89,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 761.47,
@@ -827,6 +819,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "inflow_mcm": 0,
         "outflow_mcm": 3.03,
         "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 733.96,
+        "storage_percent": 84.22,
+        "inflow_mcm": 0,
+        "outflow_mcm": 3.02,
+        "water_level_msl": 0
       }
     ],
     "national_rank": 10
@@ -843,10 +843,10 @@ export const DAMS_DATA: DamTelemetry[] = [
       100.415556,
       17.182222
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 801.4,
-    "storage_percent": 85.35,
-    "inflow_mcm": 0.03,
+    "date": "2027-01-02",
+    "storage_mcm": 798.2,
+    "storage_percent": 85.01,
+    "inflow_mcm": 0,
     "outflow_mcm": 3.02,
     "water_level_msl": 0,
     "status": "warning",
@@ -855,14 +855,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Warning",
     "capacity_mcm": 939,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 819.88,
-        "storage_percent": 87.31,
-        "inflow_mcm": 0.23,
-        "outflow_mcm": 3.02,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 816.9,
@@ -910,6 +902,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "inflow_mcm": 0.03,
         "outflow_mcm": 3.02,
         "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 798.2,
+        "storage_percent": 85.01,
+        "inflow_mcm": 0,
+        "outflow_mcm": 3.02,
+        "water_level_msl": 0
       }
     ],
     "national_rank": 11
@@ -926,10 +926,10 @@ export const DAMS_DATA: DamTelemetry[] = [
       99.629886,
       12.917017
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 584.07,
-    "storage_percent": 82.26,
-    "inflow_mcm": 0.54,
+    "date": "2027-01-02",
+    "storage_mcm": 582.72,
+    "storage_percent": 82.07,
+    "inflow_mcm": 0.55,
     "outflow_mcm": 1.73,
     "water_level_msl": 0,
     "status": "warning",
@@ -938,14 +938,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Warning",
     "capacity_mcm": 710,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 593.49,
-        "storage_percent": 83.59,
-        "inflow_mcm": 0.5,
-        "outflow_mcm": 2.18,
-        "water_level_msl": 96.44
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 591.69,
@@ -990,7 +982,15 @@ export const DAMS_DATA: DamTelemetry[] = [
         "date": "2027-01-01",
         "storage_mcm": 584.07,
         "storage_percent": 82.26,
-        "inflow_mcm": 0.54,
+        "inflow_mcm": 0.97,
+        "outflow_mcm": 1.73,
+        "water_level_msl": 96.23
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 582.72,
+        "storage_percent": 82.07,
+        "inflow_mcm": 0.55,
         "outflow_mcm": 1.73,
         "water_level_msl": 0
       }
@@ -1009,10 +1009,10 @@ export const DAMS_DATA: DamTelemetry[] = [
       103.75,
       17.3
     ],
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "storage_mcm": 254.8,
     "storage_percent": 49,
-    "inflow_mcm": 0,
+    "inflow_mcm": 0.24,
     "outflow_mcm": 0,
     "water_level_msl": 0,
     "status": "normal",
@@ -1021,14 +1021,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Normal",
     "capacity_mcm": 520,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 258.19,
-        "storage_percent": 49.65,
-        "inflow_mcm": 0,
-        "outflow_mcm": 0,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 257.62,
@@ -1076,6 +1068,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "inflow_mcm": 0,
         "outflow_mcm": 0,
         "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 254.8,
+        "storage_percent": 49,
+        "inflow_mcm": 0.24,
+        "outflow_mcm": 0,
+        "water_level_msl": 0
       }
     ],
     "national_rank": 13
@@ -1092,9 +1092,9 @@ export const DAMS_DATA: DamTelemetry[] = [
       101.647778,
       13.431944
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 318.1,
-    "storage_percent": 75.74,
+    "date": "2027-01-02",
+    "storage_mcm": 315.66,
+    "storage_percent": 75.16,
     "inflow_mcm": 0,
     "outflow_mcm": 2.31,
     "water_level_msl": 0,
@@ -1104,14 +1104,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Normal",
     "capacity_mcm": 420,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 332.8,
-        "storage_percent": 79.24,
-        "inflow_mcm": 0,
-        "outflow_mcm": 2.31,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 330.35,
@@ -1159,6 +1151,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "inflow_mcm": 0,
         "outflow_mcm": 2.31,
         "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 315.66,
+        "storage_percent": 75.16,
+        "inflow_mcm": 0,
+        "outflow_mcm": 2.31,
+        "water_level_msl": 0
       }
     ],
     "national_rank": 14
@@ -1175,11 +1175,11 @@ export const DAMS_DATA: DamTelemetry[] = [
       99.816667,
       12.451389
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 301.87,
-    "storage_percent": 77.2,
-    "inflow_mcm": 0.18,
-    "outflow_mcm": 0.18,
+    "date": "2027-01-02",
+    "storage_mcm": 301.59,
+    "storage_percent": 77.13,
+    "inflow_mcm": 0,
+    "outflow_mcm": 0.19,
     "water_level_msl": 0,
     "status": "normal",
     "status_color": "#10B981",
@@ -1187,14 +1187,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Normal",
     "capacity_mcm": 391,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 302.15,
-        "storage_percent": 77.28,
-        "inflow_mcm": 0.18,
-        "outflow_mcm": 0.18,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 302.15,
@@ -1242,6 +1234,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "inflow_mcm": 0.18,
         "outflow_mcm": 0.18,
         "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 301.59,
+        "storage_percent": 77.13,
+        "inflow_mcm": 0,
+        "outflow_mcm": 0.19,
+        "water_level_msl": 0
       }
     ],
     "national_rank": 15
@@ -1258,11 +1258,11 @@ export const DAMS_DATA: DamTelemetry[] = [
       101.561667,
       14.865
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 275.81,
-    "storage_percent": 87.7,
-    "inflow_mcm": 0.22,
-    "outflow_mcm": 0,
+    "date": "2027-01-02",
+    "storage_mcm": 273.83,
+    "storage_percent": 87.07,
+    "inflow_mcm": 0.23,
+    "outflow_mcm": 0.35,
     "water_level_msl": 0,
     "status": "warning",
     "status_color": "#F59E0B",
@@ -1270,14 +1270,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Warning",
     "capacity_mcm": 314,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 276.46,
-        "storage_percent": 87.91,
-        "inflow_mcm": 0.31,
-        "outflow_mcm": 0.35,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 276.46,
@@ -1325,6 +1317,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "inflow_mcm": 0.22,
         "outflow_mcm": 0,
         "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 273.83,
+        "storage_percent": 87.07,
+        "inflow_mcm": 0.23,
+        "outflow_mcm": 0.35,
+        "water_level_msl": 0
       }
     ],
     "national_rank": 16
@@ -1341,9 +1341,9 @@ export const DAMS_DATA: DamTelemetry[] = [
       99.661749,
       14.830645
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 234,
-    "storage_percent": 78.26,
+    "date": "2027-01-02",
+    "storage_mcm": 233.75,
+    "storage_percent": 78.18,
     "inflow_mcm": 0,
     "outflow_mcm": 0.06,
     "water_level_msl": 0,
@@ -1353,14 +1353,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Normal",
     "capacity_mcm": 299,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 235.5,
-        "storage_percent": 78.76,
-        "inflow_mcm": 0,
-        "outflow_mcm": 0.06,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 235.25,
@@ -1408,6 +1400,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "inflow_mcm": 0,
         "outflow_mcm": 0.06,
         "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 233.75,
+        "storage_percent": 78.18,
+        "inflow_mcm": 0,
+        "outflow_mcm": 0.06,
+        "water_level_msl": 0
       }
     ],
     "national_rank": 17
@@ -1424,9 +1424,9 @@ export const DAMS_DATA: DamTelemetry[] = [
       102.027308,
       14.080838
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 257.6,
-    "storage_percent": 87.4,
+    "date": "2027-01-02",
+    "storage_mcm": 256.84,
+    "storage_percent": 87.14,
     "inflow_mcm": 0,
     "outflow_mcm": 0.5,
     "water_level_msl": 0,
@@ -1436,14 +1436,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Warning",
     "capacity_mcm": 295,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 262.19,
-        "storage_percent": 88.96,
-        "inflow_mcm": 0,
-        "outflow_mcm": 0.5,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 261.42,
@@ -1491,6 +1483,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "inflow_mcm": 0,
         "outflow_mcm": 0.5,
         "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 256.84,
+        "storage_percent": 87.14,
+        "inflow_mcm": 0,
+        "outflow_mcm": 0.5,
+        "water_level_msl": 0
       }
     ],
     "national_rank": 18
@@ -1507,9 +1507,9 @@ export const DAMS_DATA: DamTelemetry[] = [
       101.558297,
       12.977205
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 253.69,
-    "storage_percent": 86,
+    "date": "2027-01-02",
+    "storage_mcm": 252.66,
+    "storage_percent": 85.65,
     "inflow_mcm": 0,
     "outflow_mcm": 0.58,
     "water_level_msl": 0,
@@ -1519,14 +1519,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Warning",
     "capacity_mcm": 295,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 259.44,
-        "storage_percent": 87.95,
-        "inflow_mcm": 0,
-        "outflow_mcm": 0.42,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 258.56,
@@ -1574,6 +1566,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "inflow_mcm": 0,
         "outflow_mcm": 0.58,
         "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 252.66,
+        "storage_percent": 85.65,
+        "inflow_mcm": 0,
+        "outflow_mcm": 0.58,
+        "water_level_msl": 0
       }
     ],
     "national_rank": 19
@@ -1590,9 +1590,9 @@ export const DAMS_DATA: DamTelemetry[] = [
       102.2774,
       14.415833
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 170.17,
-    "storage_percent": 61.88,
+    "date": "2027-01-02",
+    "storage_mcm": 169.91,
+    "storage_percent": 61.78,
     "inflow_mcm": 0,
     "outflow_mcm": 0.03,
     "water_level_msl": 0,
@@ -1602,14 +1602,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Normal",
     "capacity_mcm": 275,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 172.01,
-        "storage_percent": 62.55,
-        "inflow_mcm": 0,
-        "outflow_mcm": 0.03,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 171.75,
@@ -1657,6 +1649,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "inflow_mcm": 0,
         "outflow_mcm": 0.03,
         "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 169.91,
+        "storage_percent": 61.78,
+        "inflow_mcm": 0,
+        "outflow_mcm": 0.03,
+        "water_level_msl": 0
       }
     ],
     "national_rank": 20
@@ -1673,11 +1673,11 @@ export const DAMS_DATA: DamTelemetry[] = [
       99.04011,
       19.16138
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 272.84,
-    "storage_percent": 103.08,
-    "inflow_mcm": 0.2,
-    "outflow_mcm": 0.03,
+    "date": "2027-01-02",
+    "storage_mcm": 272.76,
+    "storage_percent": 103.05,
+    "inflow_mcm": 0.16,
+    "outflow_mcm": 0.25,
     "water_level_msl": 0,
     "status": "critical",
     "status_color": "#EF4444",
@@ -1685,14 +1685,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Critical",
     "capacity_mcm": 265,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 272.18,
-        "storage_percent": 102.71,
-        "inflow_mcm": 0.21,
-        "outflow_mcm": 0,
-        "water_level_msl": 396.95
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 272.34,
@@ -1736,9 +1728,17 @@ export const DAMS_DATA: DamTelemetry[] = [
       {
         "date": "2027-01-01",
         "storage_mcm": 272.84,
-        "storage_percent": 103.08,
+        "storage_percent": 102.96,
         "inflow_mcm": 0.2,
-        "outflow_mcm": 0.03,
+        "outflow_mcm": 0,
+        "water_level_msl": 396.99
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 272.76,
+        "storage_percent": 103.05,
+        "inflow_mcm": 0.16,
+        "outflow_mcm": 0.25,
         "water_level_msl": 0
       }
     ],
@@ -1756,10 +1756,10 @@ export const DAMS_DATA: DamTelemetry[] = [
       99.121978,
       18.92348
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 186.21,
-    "storage_percent": 70.8,
-    "inflow_mcm": 0.17,
+    "date": "2027-01-02",
+    "storage_mcm": 186.29,
+    "storage_percent": 70.83,
+    "inflow_mcm": 0.15,
     "outflow_mcm": 0.07,
     "water_level_msl": 0,
     "status": "normal",
@@ -1768,14 +1768,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Normal",
     "capacity_mcm": 263,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 185.69,
-        "storage_percent": 70.61,
-        "inflow_mcm": 0.2,
-        "outflow_mcm": 0.14,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 185.79,
@@ -1823,6 +1815,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "inflow_mcm": 0.17,
         "outflow_mcm": 0.07,
         "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 186.29,
+        "storage_percent": 70.83,
+        "inflow_mcm": 0.15,
+        "outflow_mcm": 0.07,
+        "water_level_msl": 0
       }
     ],
     "national_rank": 22
@@ -1839,11 +1839,11 @@ export const DAMS_DATA: DamTelemetry[] = [
       101.321389,
       14.314722
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 194.07,
-    "storage_percent": 86.64,
-    "inflow_mcm": 0.92,
-    "outflow_mcm": 1.8,
+    "date": "2027-01-02",
+    "storage_mcm": 192.86,
+    "storage_percent": 86.1,
+    "inflow_mcm": 0.27,
+    "outflow_mcm": 1.43,
     "water_level_msl": 0,
     "status": "warning",
     "status_color": "#F59E0B",
@@ -1851,14 +1851,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Warning",
     "capacity_mcm": 224,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 202.83,
-        "storage_percent": 90.55,
-        "inflow_mcm": 0.04,
-        "outflow_mcm": 1.27,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 201.63,
@@ -1906,6 +1898,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "inflow_mcm": 0.92,
         "outflow_mcm": 1.8,
         "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 192.86,
+        "storage_percent": 86.1,
+        "inflow_mcm": 0.27,
+        "outflow_mcm": 1.43,
+        "water_level_msl": 0
       }
     ],
     "national_rank": 23
@@ -1922,9 +1922,9 @@ export const DAMS_DATA: DamTelemetry[] = [
       99.642272,
       18.809072
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 168.33,
-    "storage_percent": 99.02,
+    "date": "2027-01-02",
+    "storage_mcm": 168.2,
+    "storage_percent": 98.94,
     "inflow_mcm": 0.03,
     "outflow_mcm": 0.16,
     "water_level_msl": 0,
@@ -1934,14 +1934,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Critical",
     "capacity_mcm": 170,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 169.11,
-        "storage_percent": 99.48,
-        "inflow_mcm": 0.03,
-        "outflow_mcm": 0.16,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 168.98,
@@ -1989,6 +1981,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "inflow_mcm": 0.03,
         "outflow_mcm": 0.16,
         "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 168.2,
+        "storage_percent": 98.94,
+        "inflow_mcm": 0.03,
+        "outflow_mcm": 0.16,
+        "water_level_msl": 0
       }
     ],
     "national_rank": 24
@@ -2005,11 +2005,11 @@ export const DAMS_DATA: DamTelemetry[] = [
       103.938048,
       16.971667
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 83.44,
-    "storage_percent": 50.57,
-    "inflow_mcm": 0.07,
-    "outflow_mcm": 0,
+    "date": "2027-01-02",
+    "storage_mcm": 83.3,
+    "storage_percent": 50.48,
+    "inflow_mcm": 0.03,
+    "outflow_mcm": 0.1,
     "water_level_msl": 0,
     "status": "normal",
     "status_color": "#10B981",
@@ -2017,14 +2017,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Normal",
     "capacity_mcm": 165,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 84,
-        "storage_percent": 50.91,
-        "inflow_mcm": 0.04,
-        "outflow_mcm": 0.1,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 83.86,
@@ -2072,6 +2064,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "inflow_mcm": 0.07,
         "outflow_mcm": 0,
         "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 83.3,
+        "storage_percent": 50.48,
+        "inflow_mcm": 0.03,
+        "outflow_mcm": 0.1,
+        "water_level_msl": 0
       }
     ],
     "national_rank": 25
@@ -2088,9 +2088,9 @@ export const DAMS_DATA: DamTelemetry[] = [
       101.654593,
       16.533333
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 138.5,
-    "storage_percent": 84.45,
+    "date": "2027-01-02",
+    "storage_mcm": 137.91,
+    "storage_percent": 84.09,
     "inflow_mcm": 0,
     "outflow_mcm": 0.52,
     "water_level_msl": 0,
@@ -2100,14 +2100,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Warning",
     "capacity_mcm": 164,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 140.17,
-        "storage_percent": 85.47,
-        "inflow_mcm": 0.25,
-        "outflow_mcm": 0.23,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 140.07,
@@ -2155,6 +2147,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "inflow_mcm": 0,
         "outflow_mcm": 0.52,
         "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 137.91,
+        "storage_percent": 84.09,
+        "inflow_mcm": 0,
+        "outflow_mcm": 0.52,
+        "water_level_msl": 0
       }
     ],
     "national_rank": 26
@@ -2171,11 +2171,11 @@ export const DAMS_DATA: DamTelemetry[] = [
       101.297011,
       12.934647
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 170.44,
-    "storage_percent": 104.08,
-    "inflow_mcm": 0,
-    "outflow_mcm": 0.69,
+    "date": "2027-01-02",
+    "storage_mcm": 170.2,
+    "storage_percent": 103.94,
+    "inflow_mcm": 0.48,
+    "outflow_mcm": 0.72,
     "water_level_msl": 0,
     "status": "critical",
     "status_color": "#EF4444",
@@ -2183,14 +2183,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Critical",
     "capacity_mcm": 164,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 174.49,
-        "storage_percent": 106.56,
-        "inflow_mcm": 0.21,
-        "outflow_mcm": 0.92,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 174.02,
@@ -2238,6 +2230,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "inflow_mcm": 0,
         "outflow_mcm": 0.69,
         "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 170.2,
+        "storage_percent": 103.94,
+        "inflow_mcm": 0.48,
+        "outflow_mcm": 0.72,
+        "water_level_msl": 0
       }
     ],
     "national_rank": 27
@@ -2254,11 +2254,11 @@ export const DAMS_DATA: DamTelemetry[] = [
       99.450405,
       15.534533
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 141.01,
-    "storage_percent": 88.13,
+    "date": "2027-01-02",
+    "storage_mcm": 138.81,
+    "storage_percent": 86.76,
     "inflow_mcm": 0,
-    "outflow_mcm": 2,
+    "outflow_mcm": 2.2,
     "water_level_msl": 0,
     "status": "warning",
     "status_color": "#F59E0B",
@@ -2266,14 +2266,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Warning",
     "capacity_mcm": 160,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 151.61,
-        "storage_percent": 94.76,
-        "inflow_mcm": 0,
-        "outflow_mcm": 1.5,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 150.11,
@@ -2321,6 +2313,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "inflow_mcm": 0,
         "outflow_mcm": 2,
         "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 138.81,
+        "storage_percent": 86.76,
+        "inflow_mcm": 0,
+        "outflow_mcm": 2.2,
+        "water_level_msl": 0
       }
     ],
     "national_rank": 28
@@ -2337,7 +2337,7 @@ export const DAMS_DATA: DamTelemetry[] = [
       101.839596,
       14.594286
     ],
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "storage_mcm": 130.23,
     "storage_percent": 84.02,
     "inflow_mcm": 0.07,
@@ -2349,14 +2349,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Warning",
     "capacity_mcm": 155,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 130.23,
-        "storage_percent": 84.02,
-        "inflow_mcm": 0.08,
-        "outflow_mcm": 0.01,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 130.23,
@@ -2404,6 +2396,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "inflow_mcm": 0.07,
         "outflow_mcm": 0,
         "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 130.23,
+        "storage_percent": 84.02,
+        "inflow_mcm": 0.07,
+        "outflow_mcm": 0,
+        "water_level_msl": 0
       }
     ],
     "national_rank": 29
@@ -2420,10 +2420,10 @@ export const DAMS_DATA: DamTelemetry[] = [
       102.147056,
       14.484167
     ],
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "storage_mcm": 89.86,
     "storage_percent": 63.73,
-    "inflow_mcm": 0,
+    "inflow_mcm": 0.1,
     "outflow_mcm": 0.04,
     "water_level_msl": 0,
     "status": "normal",
@@ -2432,14 +2432,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Normal",
     "capacity_mcm": 141,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 90.38,
-        "storage_percent": 64.1,
-        "inflow_mcm": 0,
-        "outflow_mcm": 0.04,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 90.25,
@@ -2487,6 +2479,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "inflow_mcm": 0,
         "outflow_mcm": 0.04,
         "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 89.86,
+        "storage_percent": 63.73,
+        "inflow_mcm": 0.1,
+        "outflow_mcm": 0.04,
+        "water_level_msl": 0
       }
     ],
     "national_rank": 30
@@ -2503,9 +2503,9 @@ export const DAMS_DATA: DamTelemetry[] = [
       102.5724,
       17.3604
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 64.07,
-    "storage_percent": 47.26,
+    "date": "2027-01-02",
+    "storage_mcm": 63.87,
+    "storage_percent": 47.11,
     "inflow_mcm": 0,
     "outflow_mcm": 0.08,
     "water_level_msl": 0,
@@ -2515,14 +2515,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Normal",
     "capacity_mcm": 135,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 65.34,
-        "storage_percent": 48.19,
-        "inflow_mcm": 0,
-        "outflow_mcm": 0.08,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 65.21,
@@ -2570,6 +2562,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "inflow_mcm": 0,
         "outflow_mcm": 0.08,
         "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 63.87,
+        "storage_percent": 47.11,
+        "inflow_mcm": 0,
+        "outflow_mcm": 0.08,
+        "water_level_msl": 0
       }
     ],
     "national_rank": 31
@@ -2586,10 +2586,10 @@ export const DAMS_DATA: DamTelemetry[] = [
       102.759722,
       14.299444
     ],
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "storage_mcm": 64.03,
     "storage_percent": 52.74,
-    "inflow_mcm": 0,
+    "inflow_mcm": 0.05,
     "outflow_mcm": 0,
     "water_level_msl": 0,
     "status": "normal",
@@ -2598,14 +2598,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Normal",
     "capacity_mcm": 121,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 64.45,
-        "storage_percent": 53.09,
-        "inflow_mcm": 0.05,
-        "outflow_mcm": 0,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 64.31,
@@ -2653,6 +2645,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "inflow_mcm": 0,
         "outflow_mcm": 0,
         "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 64.03,
+        "storage_percent": 52.74,
+        "inflow_mcm": 0.05,
+        "outflow_mcm": 0,
+        "water_level_msl": 0
       }
     ],
     "national_rank": 32
@@ -2669,11 +2669,11 @@ export const DAMS_DATA: DamTelemetry[] = [
       100.966202,
       13.221432
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 103.51,
-    "storage_percent": 88.47,
-    "inflow_mcm": 0.03,
-    "outflow_mcm": 0.46,
+    "date": "2027-01-02",
+    "storage_mcm": 103.22,
+    "storage_percent": 88.23,
+    "inflow_mcm": 0.2,
+    "outflow_mcm": 0.48,
     "water_level_msl": 0,
     "status": "warning",
     "status_color": "#F59E0B",
@@ -2681,14 +2681,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Warning",
     "capacity_mcm": 117,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 106.2,
-        "storage_percent": 90.76,
-        "inflow_mcm": 0,
-        "outflow_mcm": 0.51,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 105.91,
@@ -2736,6 +2728,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "inflow_mcm": 0.03,
         "outflow_mcm": 0.46,
         "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 103.22,
+        "storage_percent": 88.23,
+        "inflow_mcm": 0.2,
+        "outflow_mcm": 0.48,
+        "water_level_msl": 0
       }
     ],
     "national_rank": 33
@@ -2752,9 +2752,9 @@ export const DAMS_DATA: DamTelemetry[] = [
       99.4518,
       17.3201
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 80.61,
-    "storage_percent": 73.29,
+    "date": "2027-01-02",
+    "storage_mcm": 79.96,
+    "storage_percent": 72.69,
     "inflow_mcm": 0,
     "outflow_mcm": 0.66,
     "water_level_msl": 0,
@@ -2764,14 +2764,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Normal",
     "capacity_mcm": 110,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 84.52,
-        "storage_percent": 76.84,
-        "inflow_mcm": 0,
-        "outflow_mcm": 0.82,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 83.88,
@@ -2819,6 +2811,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "inflow_mcm": 0,
         "outflow_mcm": 0.66,
         "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 79.96,
+        "storage_percent": 72.69,
+        "inflow_mcm": 0,
+        "outflow_mcm": 0.66,
+        "water_level_msl": 0
       }
     ],
     "national_rank": 34
@@ -2835,9 +2835,9 @@ export const DAMS_DATA: DamTelemetry[] = [
       99.624806,
       18.523833
     ],
-    "date": "2027-01-01",
-    "storage_mcm": 99.51,
-    "storage_percent": 93.68,
+    "date": "2027-01-02",
+    "storage_mcm": 98.89,
+    "storage_percent": 93.1,
     "inflow_mcm": 0.52,
     "outflow_mcm": 1.14,
     "water_level_msl": 0,
@@ -2847,14 +2847,6 @@ export const DAMS_DATA: DamTelemetry[] = [
     "status_label_en": "Warning",
     "capacity_mcm": 106,
     "history7Days": [
-      {
-        "date": "2026-12-26",
-        "storage_mcm": 102.16,
-        "storage_percent": 96.18,
-        "inflow_mcm": 0.35,
-        "outflow_mcm": 0.27,
-        "water_level_msl": 0
-      },
       {
         "date": "2026-12-27",
         "storage_mcm": 102.32,
@@ -2899,6 +2891,14 @@ export const DAMS_DATA: DamTelemetry[] = [
         "date": "2027-01-01",
         "storage_mcm": 99.51,
         "storage_percent": 93.68,
+        "inflow_mcm": 0.52,
+        "outflow_mcm": 1.14,
+        "water_level_msl": 0
+      },
+      {
+        "date": "2027-01-02",
+        "storage_mcm": 98.89,
+        "storage_percent": 93.1,
         "inflow_mcm": 0.52,
         "outflow_mcm": 1.14,
         "water_level_msl": 0
